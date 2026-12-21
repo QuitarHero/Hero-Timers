@@ -1,0 +1,694 @@
+{
+  "id": "htp.strike.b15.general",
+  "name": "Nexus of Eternity (Vloxx)\nGeneral Mechanics",
+  "category": "Visions of Eternity",
+  "description": "• Type: Hotkey ( Trigger Key 0 )\n• Automatically begins on fight start.\n• Activate hotkey after Vloxx's breakbar is broken.\n• This timer can be used for all difficulty modes.\n--- Notes ---\n• Vloxx is a Attack & Cooldown Priority Boss.\nThis means his rotation can change depending on\nif the requirements to do an attack are met.\nWith this in mind, the timer is accurate enough\nfor normal group play up to 3-4 minutes each phase.\n• If an [*] appears on a timer, it means there is a\nsmall chance that another attack may happen:\n • Phase 1: PD (Spreads). If this happens, the attack\npattern continues normally but with the next PD skipped.\n • Phase 2.1: Raging Storm. If this happens,\nthe rotation is thus: RS -> CC -> JoE -> TS\n • Phase 2.2: Thousand Strikes. If this happens,\nthe rotation continues normally.\n • Phase 3.1: Division Eternal\n • Phase 3.2: PD (Spreads)\n--- Displays---\n• All attacks in all phases.\n• Normal Mode players can ignore PD in Phase 4.",
+  "author": "\nQuitarHero.1645",
+  "icon": "Assets/Strikes/B15/Vloxx.png",
+  "map": 1638,
+  "reset": { "position": [196.5837, 389.5606, 314.6541], "radius": 10,
+    "requireEntry": true, "requireOutOfCombat": true
+  },
+  "phases": [
+    {
+      "name": "Phase 1",
+      "start": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "requireEntry": true, "requireCombat": true
+      },
+      "finish": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "type": "key", "keyBind": "0",
+        "requireEntry": true
+      },
+      "alerts": [
+        /* NOTES
+        Judgement of Eternity (Greens, 8s)
+        Surrounding Curse (5s + 3s)
+        Annihilating Orb (1s + 4s + 2-3s)
+        Probability Distortion (5s + 3s)
+        Eternal Reflection (6.5s)
+        Ascension Sacrifice (6s + 0.5s + 0.5s) */
+        
+        //Start
+        { "alert": "Timer: General Mechanics",
+          "alertDuration": 5, "timestamps": [0],
+          "icon": "Assets/Strikes/B15/Vloxx.png"
+        },
+        //Block 1
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 1", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 6.2, "alertDuration": 8, "timestamps": [6.2],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Surrounding Curse", "alert": "Surrounding Curse", "set": "Phase 1", "fillColor": [109, 24, 171, 0],
+          "warningDuration": 11.9, "alertDuration": 7, "timestamps": [11.9],
+          "icon": "Assets/Strikes/B15/Surrounding_Curse.png"
+        },
+        { "warning": "Next: Annihilating Orb", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 13.9, "timestamps": [13.9],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Moving: Annihilating Orb", "alert": "Wave", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5, "alertDuration": 2, "timestamps": [18.9],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        //Block 2
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 1", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 7, "alertDuration": 8, "timestamps": [20.9],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 9.1, "alertDuration": 6.5, "timestamps": [23],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 3
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 9.2, "alertDuration": 6.5, "timestamps": [32.2],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        { "warning": "Next: Ascension Sacrifice", "alert": "Ascension Sacrifice", "set": "Phase 1", "fillColor": [121, 211, 112, 0],
+          "warningDuration": 9.8, "alertDuration": 6.5, "timestamps": [39.3],
+          "icon": "Assets/Strikes/B15/Ascension_Sacrifice.png"
+        },
+        //Block 4
+        { "warning": "Next: Annihilating Orb", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 15.4, "timestamps": [44.9],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Moving: Annihilating Orb", "alert": "Wave", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5, "alertDuration": 2, "timestamps": [49.9],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        //Block 5
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 1", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 14.2, "alertDuration": 8, "timestamps": [53.5],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 17.4, "alertDuration": 6.5, "timestamps": [56.7],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 6
+        { "warning": "Next: Surrounding Curse", "alert": "Surrounding Curse", "set": "Phase 1", "fillColor": [109, 24, 171, 0],
+          "warningDuration": 9.6, "alertDuration": 7, "timestamps": [63.1],
+          "icon": "Assets/Strikes/B15/Surrounding_Curse.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 1", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 11.7, "alertDuration": 8, "timestamps": [65.2],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 13.8, "alertDuration": 6.5, "timestamps": [67.3],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 7
+        { "warning": "Next: Annihilating Orb", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 11.7, "timestamps": [74.8],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Moving: Annihilating Orb", "alert": "Wave", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5, "alertDuration": 2, "timestamps": [79.8],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 18.7, "alertDuration": 6.5, "timestamps": [81.8],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 8
+        { "warning": "Next: Ascension Sacrifice", "alert": "Ascension Sacrifice", "set": "Phase 1", "fillColor": [121, 211, 112, 0],
+          "warningDuration": 11.8, "alertDuration": 6.5, "timestamps": [86.6],
+          "icon": "Assets/Strikes/B15/Ascension_Sacrifice.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 17.4, "alertDuration": 6.5, "timestamps": [92.2],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 9
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 1", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 11.8, "alertDuration": 8, "timestamps": [98.4],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 15.8, "alertDuration": 6.5, "timestamps": [102.4],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 10
+        { "warning": "[*] Next: Orb / Spreads", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 7.8, "timestamps": [106.2],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Moving: Annihilating Orb", "alert": "Wave", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5, "alertDuration": 2, "timestamps": [111.2],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        //Block 11
+        { "warning": "Next: Surrounding Curse", "alert": "Surrounding Curse", "set": "Phase 1", "fillColor": [109, 24, 171, 0],
+          "warningDuration": 9.4, "alertDuration": 7, "timestamps": [115.6],
+          "icon": "Assets/Strikes/B15/Surrounding_Curse.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 1", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 12.2, "alertDuration": 8, "timestamps": [118.4],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 14.4, "alertDuration": 6.5, "timestamps": [120.6],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 12
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 9.3, "alertDuration": 6.5, "timestamps": [129.9],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        { "warning": "Next: Ascension Sacrifice", "alert": "Ascension Sacrifice", "set": "Phase 1", "fillColor": [121, 211, 112, 0],
+          "warningDuration": 16.3, "alertDuration": 6.5, "timestamps": [136.9],
+          "icon": "Assets/Strikes/B15/Ascension_Sacrifice.png"
+        },
+        //Block 13
+        { "warning": "Next: Annihilating Orb", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 14.1, "timestamps": [144],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Moving: Annihilating Orb", "alert": "Wave", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5, "alertDuration": 2, "timestamps": [149],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        //Block 14
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 1", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 7.8, "alertDuration": 8, "timestamps": [151.8],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 11.5, "alertDuration": 6.5, "timestamps": [155.5],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 1", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 16.8, "alertDuration": 8, "timestamps": [160.8],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        //Block 15
+        { "warning": "Next: Surrounding Curse", "alert": "Surrounding Curse", "set": "Phase 1", "fillColor": [109, 24, 171, 0],
+          "warningDuration": 10.6, "alertDuration": 7, "timestamps": [166.1],
+          "icon": "Assets/Strikes/B15/Surrounding_Curse.png"
+        },
+        { "warning": "Next: Eternal Reflection", "alert": "Eternal Reflection", "set": "Phase 1", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 12.6, "alertDuration": 6.5, "timestamps": [168.1],
+          "icon": "Assets/Strikes/B15/Eternal_Reflection.png"
+        },
+        //Block 16
+        { "warning": "Next: Annihilating Orb", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 13.7, "timestamps": [174.5],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        },
+        { "warning": "Moving: Annihilating Orb", "alert": "Wave", "set": "Phase 1", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5, "alertDuration": 2, "timestamps": [179.5],
+          "icon": "Assets/Strikes/B15/Annihilating_Orb.png"
+        }
+      ]
+    },
+    {
+      "name": "Phase 2",
+      "start": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "requireEntry": true
+      },
+      "finish": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "type": "key", "keyBind": "0",
+        "requireEntry": true
+      },
+      "alerts": [
+        /* NOTES
+        Hotkey Accountability (-0.5s from real times)
+        Judgement of Eternity (Greens, 8s)
+        Raging Storm (1s * 12s [2.5s to hit per])
+        Cosmic Charge (2.3s + 3.1s)
+        Probability Distortion (5s + 3s)
+        Thousand Strikes (4s)
+        Worldpiercer (4s) */
+        
+        //Start
+        { "alert": "Phase 2",
+          "alertDuration": 3.2, "timestamps": [0],
+          "icon": "Assets/Strikes/B15/Vloxx.png"
+        },
+        //Block 1
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 2", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 3.2, "alertDuration": 8, "timestamps": [3.2],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 5.1, "timestamps": [5.1],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        { "warning": "Prepare: Cosmic Charge", "alert": "Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 2.3, "alertDuration": 3.1, "timestamps": [7.4],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        { "warning": "Next: Worldpiercer", "alert": "Worldpiercer", "set": "Phase 2", "fillColor": [186, 44, 50, 0],
+          "warningDuration": 14.2, "alertDuration": 4, "timestamps": [14.2],
+          "icon": "Assets/Strikes/B15/Worldpiercer.png"
+        },
+        //Block 2
+        { "warning": "Next: Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 8.9, "timestamps": [23.1],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14.5, "timestamps": [37.6],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 11.6, "alertDuration": 4, "timestamps": [29.8],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        },
+        //Block 3
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 2", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 12.7, "alertDuration": 8, "timestamps": [35.8],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 8, "alertDuration": 4, "timestamps": [41.8],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        },
+        //Block 4
+        { "warning": "Next: Worldpiercer", "alert": "Worldpiercer", "set": "Phase 2", "fillColor": [186, 44, 50, 0],
+          "warningDuration": 14.7, "alertDuration": 4, "timestamps": [50.5],
+          "icon": "Assets/Strikes/B15/Worldpiercer.png"
+        },
+        //Block 5
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 2", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 12.3, "alertDuration": 8, "timestamps": [58.1],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 14.8, "timestamps": [60.6],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        { "warning": "Prepare: Cosmic Charge", "alert": "Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 2.3, "alertDuration": 3.1, "timestamps": [62.9],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        //Block 6
+        { "warning": "Next: Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 12, "timestamps": [72.6],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14.5, "timestamps": [87.1],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 12.5, "alertDuration": 4, "timestamps": [78.5],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        },
+        //Block 7
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 2", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 12.4, "alertDuration": 8, "timestamps": [85],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Worldpiercer", "alert": "Worldpiercer", "set": "Phase 2", "fillColor": [186, 44, 50, 0],
+          "warningDuration": 14.6, "alertDuration": 4, "timestamps": [87.2],
+          "icon": "Assets/Strikes/B15/Worldpiercer.png"
+        },
+        //Block 8
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 7.5, "alertDuration": 4, "timestamps": [94.7],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        },
+        //Block 9
+        { "warning": "[*] Next: Greens / Raging Storm", "alert": "Judgement of Eternity", "set": "Phase 2", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 12.3, "alertDuration": 8, "timestamps": [104.4],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "[*] Next: Charge / Thousand Strikes", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 14.7, "timestamps": [106.8],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        { "warning": "Prepare: Cosmic Charge", "alert": "Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 2.3, "alertDuration": 3.1, "timestamps": [109.1],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        //Block 10
+        { "warning": "Next: Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14, "timestamps": [118.4],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14.5, "timestamps": [132.9],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Next: Worldpiercer", "alert": "Worldpiercer", "set": "Phase 2", "fillColor": [186, 44, 50, 0],
+          "warningDuration": 11.8, "alertDuration": 4, "timestamps": [124],
+          "icon": "Assets/Strikes/B15/Worldpiercer.png"
+        },
+        //Block 11 (From here we manually provide times)
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 2", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 8.6, "alertDuration": 8, "timestamps": [132.6],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 10.6, "alertDuration": 4, "timestamps": [134.6],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        },
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 21.9, "alertDuration": 4, "timestamps": [145.9],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        },
+        //Block 12
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 2", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 15.3, "alertDuration": 8, "timestamps": [153.9],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 17.9, "timestamps": [156.5],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        { "warning": "Prepare: Cosmic Charge", "alert": "Cosmic Charge", "set": "Phase 2", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 2.3, "alertDuration": 3.1, "timestamps": [158.8],
+          "icon": "Assets/Strikes/B15/Cosmic_Charge.png"
+        },
+        //Block 13
+        { "warning": "Next: Worldpiercer", "alert": "Worldpiercer", "set": "Phase 2", "fillColor": [186, 44, 50, 0],
+          "warningDuration": 8.2, "alertDuration": 4, "timestamps": [164.7],
+          "icon": "Assets/Strikes/B15/Worldpiercer.png"
+        },
+        { "warning": "Next: Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14.3, "timestamps": [170.8],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Raging Storm", "set": "Phase 2", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14.5, "timestamps": [185.3],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        },
+        { "warning": "Next: Thousand Strikes", "alert": "Thousand Strikes", "set": "Phase 2", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 23.2, "alertDuration": 4, "timestamps": [179.7],
+          "icon": "Assets/Strikes/B15/Thousand_Strikes.png"
+        }
+      ]
+    },
+    {
+      "name": "Phase 3",
+      "start": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "requireEntry": true
+      },
+      "finish": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "type": "key", "keyBind": "0",
+        "requireEntry": true
+      },
+      "alerts": [
+        /* NOTES
+        Hotkey Accountability (-0.5s from real times)
+        Judgement of Eternity (Greens, 8s)
+        Echoing Blade (5.3s)
+        Slice Through Reality (3.5s + 3s [+ 4s])
+        Probability Distortion (5s + 3s)
+        Division Eternal (3s)
+        Excision Extremis (6s) */
+        
+        //Start
+        { "alert": "Phase 3",
+          "alertDuration": 3, "timestamps": [0],
+          "icon": "Assets/Strikes/B15/Vloxx.png"
+        },
+        //Block 1
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 3", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 3, "alertDuration": 8, "timestamps": [3],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 4.7, "alertDuration": 5.3, "timestamps": [4.7],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        { "warning": "Next: Slice Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 11.4, "timestamps": [11.4],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        { "warning": "Prepare: Slicing Reality", "alert": "Slicing Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 3.5, "alertDuration": 3, "timestamps": [14.9],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        //Block 2
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 8, "alertDuration": 6, "timestamps": [19.4],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 3", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 14, "alertDuration": 8, "timestamps": [25.4],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        //Block 3
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 9.6, "alertDuration": 4, "timestamps": [27.5],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 12.6, "alertDuration": 5.3, "timestamps": [30.5],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 4
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 9.7, "alertDuration": 6, "timestamps": [40.2],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 15, "alertDuration": 4, "timestamps": [45.5],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 5
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 3", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 10, "alertDuration": 8, "timestamps": [50.2],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "[*] Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 16.4, "alertDuration": 6, "timestamps": [56.6],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 18.8, "alertDuration": 5.3, "timestamps": [59],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 6
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 3", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 8.8, "alertDuration": 8, "timestamps": [67.8],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 10.9, "alertDuration": 4, "timestamps": [69.9],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 7
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 7.8, "alertDuration": 6, "timestamps": [75.6],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 12.3, "alertDuration": 4, "timestamps": [80.1],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 8
+        { "warning": "Next: Slice Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 14.9, "timestamps": [84.8],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        { "warning": "Prepare: Slicing Reality", "alert": "Slicing Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 3.5, "alertDuration": 3, "timestamps": [88.5],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        { "warning": "[*] Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 9.9, "alertDuration": 5.3, "timestamps": [90],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 9
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 3", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 13.4, "alertDuration": 8, "timestamps": [98.2],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 12.2, "alertDuration": 6, "timestamps": [103.7],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 3", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 16.7, "alertDuration": 8, "timestamps": [108.2],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 18.9, "alertDuration": 4, "timestamps": [110.4],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 10
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 12, "alertDuration": 5.3, "timestamps": [115.7],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 11
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 10.6, "alertDuration": 6, "timestamps": [125],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 15.1, "alertDuration": 4, "timestamps": [129.5],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 12
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 13.5, "alertDuration": 4, "timestamps": [138.5],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 3", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 13.3, "alertDuration": 8, "timestamps": [142.8],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 15, "alertDuration": 5.3, "timestamps": [144.5],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 13
+        { "warning": "Next: Slice Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 12.7, "timestamps": [151.2],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        { "warning": "Prepare: Slicing Reality", "alert": "Slicing Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 3.5, "alertDuration": 3, "timestamps": [154.7],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        //Block 14
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 9.5, "alertDuration": 6, "timestamps": [160.7],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 3", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 10.1, "alertDuration": 8, "timestamps": [164.8],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 9.2, "alertDuration": 4, "timestamps": [166.9],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 12.2, "alertDuration": 5.3, "timestamps": [169.9],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 15
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 10.9, "alertDuration": 6, "timestamps": [180.8],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 15.4, "alertDuration": 4, "timestamps": [185.3],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 16
+        { "warning": "Next: Judgement of Eternity", "alert": "Judgement of Eternity", "set": "Phase 3", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 9.1, "alertDuration": 8, "timestamps": [189.9],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 12.3, "alertDuration": 4, "timestamps": [193.1],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 15.6, "alertDuration": 5.3, "timestamps": [196.4],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 17
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 12.5, "alertDuration": 6, "timestamps": [205.6],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "set": "Phase 3", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 13.7, "alertDuration": 8, "timestamps": [210.1],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Division Eternal", "alert": "Division Eternal", "set": "Phase 3", "fillColor": [112, 56, 146, 0],
+          "warningDuration": 15.8, "alertDuration": 4, "timestamps": [212.2],
+          "icon": "Assets/Strikes/B15/Division_Eternal.png"
+        },
+        //Block 18
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 10.5, "alertDuration": 6, "timestamps": [222.1],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Echoing Blade", "alert": "Echoing Blade", "set": "Phase 3", "fillColor": [85, 145, 196, 0],
+          "warningDuration": 12.4, "alertDuration": 5.3, "timestamps": [224.6],
+          "icon": "Assets/Strikes/B15/Echoing_Blade.png"
+        },
+        //Block 19
+        { "warning": "Next: Slice Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 15, "timestamps": [231.2],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        { "warning": "Prepare: Slicing Reality", "alert": "Slicing Through Reality", "set": "Phase 3", "fillColor": [28, 93, 178, 0],
+          "warningDuration": 3.5, "alertDuration": 3, "timestamps": [234.7],
+          "icon": "Assets/Strikes/B15/Slice_Through_Reality.png"
+        },
+        { "warning": "Next: Excision Extremis", "alert": "Excision Extremis", "set": "Phase 3", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 9.2, "alertDuration": 6, "timestamps": [240.4],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        }
+      ]
+    },
+    {
+      "name": "Phase 4",
+      "start": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "requireEntry": true
+      },
+      "finish": { "position": [310.4294, 389.3157, 314.7974], "radius": 150,
+        "type": "key", "keyBind": "0",
+        "requireEntry": true
+      },
+      "alerts": [
+        /* NOTES
+        Hotkey Accountability (-0.5s from real times)
+        Start Delay: ~2.8s
+        Judgement of Eternity (Greens, 8s, 30s interval)
+        Surrounding Curse (7s, 10s interval, ONLY in CM/LCM)
+        Excision Extremis (6s, 15s interval)
+        Probability Distortion (5s + 3s, Spreads, 20s interval)
+        Raging Storm (3s interval, start delay: 2.7s + 12s) */
+        
+        //Start
+        { "alert": "Phase 4",
+          "alertDuration": 4, "timestamps": [0],
+          "icon": "Assets/Strikes/B15/Vloxx.png"
+        },
+        //Judgement of Eternity
+        { "warning": "Next: Judgement of Eternity", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 2.3, "timestamps": [2.3],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        { "warning": "Next: Judgement of Eternity", "fillColor": [33, 184, 17, 0],
+          "warningDuration": 22, "timestamps": [32.3, 62.3, 92.3],
+          "icon": "Assets/Strikes/B15/Judgement_of_Eternity.png"
+        },
+        //Surrounding Curse
+        { "warning": "Next: Surrounding Curse", "fillColor": [109, 24, 171, 0],
+          "warningDuration": 12.3, "timestamps": [12.3],
+          "icon": "Assets/Strikes/B15/Surrounding_Curse.png"
+        },
+        { "warning": "Next: Surrounding Curse", "fillColor": [109, 24, 171, 0],
+          "warningDuration": 10, "timestamps": [22.3, 32.3, 42.3, 52.3, 62.3, 72.3, 82.3, 92.3],
+          "icon": "Assets/Strikes/B15/Surrounding_Curse.png"
+        },
+        //Excision Extremis
+        { "warning": "Next: Excision Extremis", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 17.3, "timestamps": [17.3],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        { "warning": "Next: Excision Extremis", "fillColor": [134, 52, 201, 0],
+          "warningDuration": 9, "timestamps": [32.3, 47.3, 62.3, 77.3],
+          "icon": "Assets/Strikes/B15/Excision_Extremis.png"
+        },
+        //Probability Distortion (Spreads)
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 12.3, "alertDuration": 8, "timestamps": [22.3],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        { "warning": "Next: Probability Distortion", "alert": "Probability Distortion", "fillColor": [158, 119, 13, 0],
+          "warningDuration": 12, "alertDuration": 8, "timestamps": [42.3, 62.3, 82.3],
+          "icon": "Assets/Strikes/B15/Probability_Distortion.png"
+        },
+        //Raging Storm
+        { "warning": "Next: Raging Storm", "alert": "Raging Storm", "fillColor": [89, 137, 200, 0],
+          "warningDuration": 14.3, "alertDuration": 75.7, "timestamps": [14.3],
+          "icon": "Assets/Strikes/B15/Raging_Storm.png"
+        }
+      ]
+    }
+  ]
+}
