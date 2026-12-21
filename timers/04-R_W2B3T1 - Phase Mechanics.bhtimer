@@ -67,9 +67,9 @@
       ],
       "actions": [
         //'Time' is just 37.42 (time between shields) - 9.35 (avg time between blood shards w/ fail reflect)
-        { "name": "Failed Reflect", "type": "skipTime", "sets": ["Failed_Reflect"], "time": 28.07,
+        { "name": "Failed Reflect", "type": "skipTime", "sets": ["Failed_Reflect"], "time": 22,
           "trigger": {
-            "position": [-150.5, 149.9], "radius": 35,
+            "position": [-150.5, 149.9, 131.5], "radius": 35,
             "type": "key", "keyBind": "3", "requireEntry": true
           }
         }
